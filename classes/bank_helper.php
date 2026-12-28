@@ -265,10 +265,10 @@ class bank_helper
         }
         return $record;
     }
-    public static function create_code($id,$codeprefix=null): string
+    public static function create_code($id,$codeprefix=null,$separator="_"): string
     {
         if($codeprefix) {
-            return $codeprefix . "_" . $id;
+            return $codeprefix . $separator . $id;
         }
         else
         {

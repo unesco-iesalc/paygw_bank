@@ -20,6 +20,7 @@ $paymentarea = required_param('paymentarea', PARAM_AREA);
 $itemid = required_param('itemid', PARAM_INT);
 $description = required_param('description', PARAM_TEXT);
 $description=json_decode('"'.$description.'"');
+$description= s($description);
 $params = [
     'component' => $component,
     'paymentarea' => $paymentarea,
